@@ -289,12 +289,6 @@ export const CATALOGUE = [
     "lang": "en"
   },
   {
-    "path": "/jobs/",
-    "title": "Real Job Listings by City | Middle East Job Hub",
-    "description": "Browse current job listings published by selected employers using public career-board feeds. Filter real vacancies by Middle East city and keyword.",
-    "lang": "en"
-  },
-  {
     "path": "/partners/",
     "title": "Partnerships & Sponsorships — Middle East Job Hub",
     "description": "Partner with Middle East Job Hub through verified employer listings, clearly labelled sponsorships, editorial resources, and transparent referral relationships.",

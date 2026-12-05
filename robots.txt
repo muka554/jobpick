@@ -2,6 +2,12 @@
 
 User-agent: *
 Allow: /
+# Internal working notes, test records and source code are not reader content.
+Disallow: /tests/
+Disallow: /scripts/
+Disallow: /deployment/
+Disallow: /supabase/
+Disallow: /cv-service-google-oauth/
+Disallow: /*.md$
 
 Sitemap: https://jobpick20.com/sitemap.xml
-# cache-refresh-trigger

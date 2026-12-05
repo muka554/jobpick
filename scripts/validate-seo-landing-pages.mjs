@@ -123,12 +123,12 @@ for (const file of files) {
   if (!jsonLdTypes.length) addFailure(file, 'structured data contains no @type');
   if (/noindex/i.test(robots || '')) pageWarnings.push('robots contains noindex');
   if (pageWarnings.length) warnings.push({ file: rel, warnings: pageWarnings });
-  results.push({ file: rel, expected, title, descriptionLength: description?.length || 0, canonical, ogUrl, h1Count, jsonLdBlocks: jsonLdBlocks.length, jsonLdTypes, warnings: pageWarnings });
+  results.push({ file: rel, expected, indexable: !/noindex/i.test(robots || ''), title, descriptionLength: description?.length || 0, canonical, ogUrl, h1Count, jsonLdBlocks: jsonLdBlocks.length, jsonLdTypes, warnings: pageWarnings });
 }
 
 const sitemapXml = await readFile(join(root, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-const expectedUrls = new Set(results.map((page) => page.expected));
+const expectedUrls = new Set(results.filter((page) => page.indexable).map((page) => page.expected));
 if (new Set(sitemapUrls).size !== sitemapUrls.length) failures.push({ file: 'sitemap.xml', message: 'sitemap URLs must be unique' });
 for (const expectedUrl of expectedUrls) {
   if (!sitemapUrls.includes(expectedUrl)) failures.push({ file: 'sitemap.xml', message: `missing canonical page ${expectedUrl}` });
