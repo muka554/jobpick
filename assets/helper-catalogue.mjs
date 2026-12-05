@@ -151,12 +151,6 @@ export const CATALOGUE = [
     "lang": "en"
   },
   {
-    "path": "/employers/",
-    "title": "For Employers — List a Middle East Job | Middle East Job Hub",
-    "description": "Share a verified Middle East vacancy with JobPick. Learn how employer listings are reviewed, displayed, and linked to the original application source.",
-    "lang": "en"
-  },
-  {
     "path": "/guides/bahrain-job-search-guide/",
     "title": "Bahrain Jobs: Public & Employer Routes | JobPick",
     "description": "Compare Bahrain jobseeker registration, Tamkeen enterprise support and employer applications, with Manama worksite and BAC employer checks.",
@@ -286,12 +280,6 @@ export const CATALOGUE = [
     "path": "/jobs-in-uae/",
     "title": "Jobs in UAE: Search by City & Role | JobPick",
     "description": "Find UAE jobs by city, sector, and role, with routes for Dubai, Abu Dhabi, IT, customer service, and technical support.",
-    "lang": "en"
-  },
-  {
-    "path": "/partners/",
-    "title": "Partnerships & Sponsorships — Middle East Job Hub",
-    "description": "Partner with Middle East Job Hub through verified employer listings, clearly labelled sponsorships, editorial resources, and transparent referral relationships.",
     "lang": "en"
   },
   {
