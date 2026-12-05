@@ -2,8 +2,8 @@
 export const CATALOGUE = [
   {
     "path": "/",
-    "title": "Middle East Job Websites & Job Boards | Middle East Job Hub",
-    "description": "Search Middle East job boards, employer platforms, and public employment portals with practical guidance for UAE and GCC job seekers.",
+    "title": "Job Search Guides, CV Tools & Job Boards | Middle East Job Hub",
+    "description": "Independent Middle East job-search guides, free CV and interview tools, employer checks, and one search across trusted job boards and official portals.",
     "lang": "en"
   },
   {
